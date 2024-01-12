@@ -10,7 +10,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.android.example.export.TestClass
+import com.android.example.export.Test
 import com.android.example.ui.theme.QuickjsandroidTheme
 import com.quickjs.JSContext
 import com.quickjs.JSRuntime
@@ -30,7 +30,7 @@ class MainActivity : ComponentActivity() {
             }
         }
         val context = JSContext(JSRuntime());
-        context.registerClass("Test", TestClass::class.java);
+        context.registerClass("Test", Test::class.java);
         context.evaluateScript("var test = new Test(); test.sayHello(\"123\")", null);
     }
 }
